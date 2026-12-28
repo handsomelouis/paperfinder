@@ -1,0 +1,3 @@
+﻿Date 日期,Board 考试局,Subject 科目,Code 代码,Session 考试季,Paper 卷号,Question 题号,Score 得分,Max 满分,Mistake 错因,Action 下次检查,Retest date 复练日期,Retest score 复练得分,Source 来源
+Example 示例,Cambridge,Physics,9702,May/June 2025,42,Example,3,5,Converted cm as mm,Write every quantity in SI before substitution,In two days,,https://pastpaperfinder.com/subjects/9702/2025/s
+Example 示例,AQA,English Language,8700,June 2025,1,Example,,,Quotation without explanation,Explain the effect of one specific word,In two days,,https://pastpaperfinder.com/subjects/8700/2025/s
